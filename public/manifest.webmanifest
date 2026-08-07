@@ -1,0 +1,12 @@
+{
+  "name": "BLASTBOUND",
+  "short_name": "BLASTBOUND",
+  "description": "A fast original 1v1 browser platform fighter.",
+  "start_url": "/",
+  "display": "fullscreen",
+  "background_color": "#070912",
+  "theme_color": "#090b13",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
